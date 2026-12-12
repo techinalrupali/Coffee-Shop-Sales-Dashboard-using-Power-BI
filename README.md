@@ -1,6 +1,4 @@
 # Coffee-Shop-Sales-Dashboard-using-Power-BI
-Interactive Coffee Shop Sales Dashboard created using Microsoft Power BI to analyze transactions, revenue, profit, store performance, city sales, and product categories.
-# Coffee-Shop-Sales-Dashboard-using-Power-BI
 
 This project is an interactive Coffee Shop Sales Dashboard created using Microsoft Power BI to analyze coffee shop sales data and identify useful insights related to transactions, quantity sold, revenue, profit, branches, shops, cities, and product categories.
 
